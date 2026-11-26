@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f14"/>
+      <stop offset="1" stop-color="#111a12"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1d2a1f" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+  <rect x="0" y="0" width="8" height="400" fill="#00C853"/>
+  <text x="72" y="92" font-family="Menlo, Consolas, monospace" font-size="22" fill="#00C853">$ ./ai-hacking-guide --year 2026</text>
+  <text x="72" y="182" font-family="Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">The AI Hacking Guide</text>
+  <text x="72" y="236" font-family="Helvetica, Arial, sans-serif" font-size="28" fill="#b8c4bb">LLM attacks · AI agents · Red teaming tools · Labs · Real threat intel</text>
+  <text x="72" y="320" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">by Hassan Ansari</text>
+  <text x="72" y="356" font-family="Menlo, Consolas, monospace" font-size="20" fill="#00C853">IG/YT @trickyhash  ·  GitHub @th3hash  ·  hackproofhacks.com</text>
+  <g transform="translate(1040 120)" fill="none" stroke="#00C853" stroke-width="3">
+    <rect x="0" y="0" width="160" height="160" rx="24"/>
+    <circle cx="52" cy="66" r="12" fill="#00C853"/>
+    <circle cx="108" cy="66" r="12" fill="#00C853"/>
+    <path d="M44 112 Q80 136 116 112"/>
+    <path d="M80 0 V-28"/>
+    <circle cx="80" cy="-36" r="8" fill="#00C853"/>
+  </g>
+  <text x="1120" y="330" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#b8c4bb">#3 Feedspot 2026</text>
+</svg>
