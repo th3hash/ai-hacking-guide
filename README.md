@@ -73,6 +73,8 @@ Prompt injecting a company's chatbot "just to see" can still be unauthorized acc
 14. [Learn this with me](#14-learn-this-with-me)
 15. [FAQ](#15-faq)
 
+> 🧰 **Looking for tools?** The full catalog of **100+ AI hacking tools** (scanners, fuzzers, MCP scanners, model scanners, pentest agents, guardrails, benchmarks) lives in **[TOOLS.md](TOOLS.md)**.
+
 ---
 
 ## 1. What "AI hacking" actually means
@@ -204,6 +206,8 @@ These are the tools worth learning first. All free.
 
 My honest take: start with **garak** to understand what a scan looks like, then **Promptfoo** for app-level testing, then **PyRIT** once you need multi-turn attacks.
 
+**Want the full arsenal?** [TOOLS.md](TOOLS.md) covers 100+ tools in 16 categories: jailbreak fuzzers like FuzzyAI and promptmap2, MCP scanners from Cisco and Invariant Labs, model file scanners like ModelScan and Fickling, adversarial ML libraries, security-tuned models, guardrails you'll need to test around, benchmarks, and a "which tool should I start with" cheat sheet.
+
 ---
 
 ## 7. AI-powered pentesting agents (AI that hacks)
@@ -215,6 +219,8 @@ This is the "hacking with AI" side, and it moved fast in 2026.
 **Commercial platforms:** XBOW, Horizon3.ai NodeZero, Pentera, Aikido, Astra, Intruder, and the AWS Security Agent, which Amazon made commercially available in March 2026.
 
 **What this means for you:** these tools are great at breadth and speed on known bug classes. They still struggle with business logic, weird auth flows and creative chaining, which is exactly where human testers earn their money. Learn to drive the agents, and keep sharpening the parts they can't do.
+
+There are now dozens of these agents, including Shannon, HexStrike AI, Decepticon, RedAmon, NeuroSploit and hackingBuddyGPT. The full list with repo links and one-line descriptions is in [TOOLS.md, section 5](TOOLS.md#5-open-source-ai-pentesting-agents-ai-that-hacks).
 
 One warning from the defender side: Microsoft reported in November 2026 that ARTEX, a publicly available AI pentesting framework released in July 2026, has been abused by many threat actors for recon, credential attacks and web exploitation. The same tools you use legally are in attackers' hands too.
 
